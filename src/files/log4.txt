@@ -1,0 +1,215 @@
+ExeStack: 
+( ( varf->String ) | ( varf=src\files\test.in | ( openRFile ( varf ) | ( ( varc->Int ) | ( readFile (varf, varc ) | ( print( varc ) | ( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) ) ) ) ) ) ) )
+
+SymTable: 
+
+Out: 
+
+FileTable:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( varf->String )
+( varf=src\files\test.in | ( openRFile ( varf ) | ( ( varc->Int ) | ( readFile (varf, varc ) | ( print( varc ) | ( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) ) ) ) ) ) )
+
+SymTable: 
+
+Out: 
+
+FileTable:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( varf=src\files\test.in | ( openRFile ( varf ) | ( ( varc->Int ) | ( readFile (varf, varc ) | ( print( varc ) | ( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) ) ) ) ) ) )
+
+SymTable: 
+varf->-
+
+Out: 
+
+FileTable:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+varf=src\files\test.in
+( openRFile ( varf ) | ( ( varc->Int ) | ( readFile (varf, varc ) | ( print( varc ) | ( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) ) ) ) ) )
+
+SymTable: 
+varf->-
+
+Out: 
+
+FileTable:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( openRFile ( varf ) | ( ( varc->Int ) | ( readFile (varf, varc ) | ( print( varc ) | ( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) ) ) ) ) )
+
+SymTable: 
+varf->src\files\test.in
+
+Out: 
+
+FileTable:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+openRFile ( varf )
+( ( varc->Int ) | ( readFile (varf, varc ) | ( print( varc ) | ( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) ) ) ) )
+
+SymTable: 
+varf->src\files\test.in
+
+Out: 
+
+FileTable:
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( ( varc->Int ) | ( readFile (varf, varc ) | ( print( varc ) | ( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) ) ) ) )
+
+SymTable: 
+varf->src\files\test.in
+
+Out: 
+
+FileTable:
+   src\files\test.in
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( varc->Int )
+( readFile (varf, varc ) | ( print( varc ) | ( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) ) ) )
+
+SymTable: 
+varf->src\files\test.in
+
+Out: 
+
+FileTable:
+   src\files\test.in
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( readFile (varf, varc ) | ( print( varc ) | ( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) ) ) )
+
+SymTable: 
+varf->src\files\test.in
+varc->0
+
+Out: 
+
+FileTable:
+   src\files\test.in
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+readFile (varf, varc )
+( print( varc ) | ( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) ) )
+
+SymTable: 
+varf->src\files\test.in
+varc->0
+
+Out: 
+
+FileTable:
+   src\files\test.in
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( print( varc ) | ( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) ) )
+
+SymTable: 
+varf->src\files\test.in
+varc->15
+
+Out: 
+
+FileTable:
+   src\files\test.in
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+print( varc )
+( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) )
+
+SymTable: 
+varf->src\files\test.in
+varc->15
+
+Out: 
+
+FileTable:
+   src\files\test.in
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( readFile (varf, varc ) | ( print( varc ) | closeRFile ( varf ) ) )
+
+SymTable: 
+varf->src\files\test.in
+varc->15
+
+Out: 
+15
+
+FileTable:
+   src\files\test.in
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+readFile (varf, varc )
+( print( varc ) | closeRFile ( varf ) )
+
+SymTable: 
+varf->src\files\test.in
+varc->15
+
+Out: 
+15
+
+FileTable:
+   src\files\test.in
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+( print( varc ) | closeRFile ( varf ) )
+
+SymTable: 
+varf->src\files\test.in
+varc->43
+
+Out: 
+15
+
+FileTable:
+   src\files\test.in
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+print( varc )
+closeRFile ( varf )
+
+SymTable: 
+varf->src\files\test.in
+varc->43
+
+Out: 
+15
+
+FileTable:
+   src\files\test.in
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+closeRFile ( varf )
+
+SymTable: 
+varf->src\files\test.in
+varc->43
+
+Out: 
+15
+43
+
+FileTable:
+   src\files\test.in
+--------------------------------------------------------------------------------------------------------------------------------------------
+ExeStack: 
+
+SymTable: 
+varf->src\files\test.in
+varc->43
+
+Out: 
+15
+43
+
+FileTable:
+   src\files\test.in
+--------------------------------------------------------------------------------------------------------------------------------------------
